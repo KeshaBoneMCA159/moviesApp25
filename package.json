@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "axios": "^1.13.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "gitignore": "^0.7.0"
+  },
+  "name": "movie-app",
+  "version": "1.0.0",
+  "description": "Tons of Movies App",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "Spinach Kesh",
+  "license": "ISC"
+}
